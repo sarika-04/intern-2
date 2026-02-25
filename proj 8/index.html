@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Netflix Clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <h1 class="logo">NETFLIX</h1>
+    <nav>
+      <button onclick="showAll()">Home</button>
+      <button onclick="showMovies()">Movies</button>
+      <button onclick="showSeries()">Series</button>
+    </nav>
+  </header>
+
+  <main>
+    <h2 id="sectionTitle">Popular on Netflix</h2>
+    <div class="card-container" id="content"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+  background: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  width: 350px;
+}
+
+.progress-container {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.progress-container::before {
+  content: '';
+  background: #ccc;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  height: 4px;
+  width: 100%;
+  transform: translateY(-50%);
+}
+
+.progress {
+  background: #333;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  height: 4px;
+  width: 0%;
+  transform: translateY(-50%);
+  transition: 0.3s ease;
+}
+
+.circle {
+  background: #fff;
+  border: 3px solid #ccc;
+  border-radius: 50%;
+  height: 30px;
+  width: 30px;
+  line-height: 24px;
+  text-align: center;
+  z-index: 1;
+}
+
+.circle.active {
+  border-color: #333;
+}
+
+.buttons button {
+  padding: 8px 15px;
+  margin: 5px;
+  cursor: pointer;
+}
